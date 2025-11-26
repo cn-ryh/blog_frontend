@@ -1,0 +1,55 @@
+{
+    "colors": {
+        "primary": "#FF9CBB",
+        "secondary1": "#9CD4FF",
+        "secondary2": "#B490FF",
+        "secondary3": "#9CFFD4",
+        "background": "#F5F5F5",
+        "cardBackground": "#FFFFFF",
+        "textPrimary": "#333333",
+        "textSecondary": "#666666"
+    },
+    "darkMode": false,
+    "layout": {
+        "sidebarWidth": 280,
+        "contentMaxWidth": 1200,
+        "showSidebarOnMobile": false
+    },
+    "features": {
+        "enableComments": true,
+        "enableSocialShare": true,
+        "enableReadingProgress": true
+    },
+    "animations": {
+        "enableAnimations": true,
+        "animationSpeed": "normal"
+    },
+    "heroMode": {
+        "enabled": false,
+        "backgroundImage": "https://picsum.photos/id/1/1920/1080",
+        "titleSize": "large",
+        "showSocialLinks": true,
+        "socialLinks": [
+            {
+                "name": "GitHub",
+                "icon": "github",
+                "url": "#"
+            },
+            {
+                "name": "Twitter",
+                "icon": "twitter",
+                "url": "#"
+            },
+            {
+                "name": "Bilibili",
+                "icon": "bilibili",
+                "url": "#"
+            },
+            {
+                "name": "微博",
+                "icon": "weibo",
+                "url": "#"
+            }
+        ]
+    }
+}

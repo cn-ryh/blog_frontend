@@ -1,0 +1,169 @@
+// 二次元风格主题CSS变量
+
+:root {
+  // 主色调 - 保持与主题配置类型一致的命名
+  --color-primary: #FF9CBB; // 樱粉色
+  --primary-color: #FF9CBB; // 兼容旧代码
+  --primary-color-dark: #FF7CA5; // 加深的主色调
+  
+  // 辅助色
+  --color-secondary1: #9CD4FF; // 天蓝色
+  --color-secondary2: #B490FF; // 紫色
+  --color-secondary3: #9CFFD4; // 薄荷绿
+  --secondary-color-1: #9CD4FF; // 兼容旧代码
+  --secondary-color-2: #B490FF; // 兼容旧代码
+  --secondary-color-3: #9CFFD4; // 兼容旧代码
+  
+  // 中性色
+  --color-background: #F5F5F5; // 背景色
+  --color-cardBackground: #FFFFFF; // 卡片背景色
+  --color-textPrimary: #333333; // 主要文本色
+  --color-textSecondary: #666666; // 次要文本色
+  --text-light: #999999; // 浅色文本
+  --background-color: #F5F5F5; // 兼容旧代码
+  --card-background: #FFFFFF; // 兼容旧代码
+  --text-primary: #333333; // 兼容旧代码
+  --text-secondary: #666666; // 兼容旧代码
+  --bg-primary: #F5F5F5; // 兼容MainLayout中的使用
+  
+  // 功能色
+  --success-color: #9CFFD4;
+  --warning-color: #FFE09C;
+  --error-color: #FF9CA8;
+  --info-color: #9CD4FF;
+  
+  // 圆角
+  --border-radius-small: 4px;
+  --border-radius-medium: 8px;
+  --border-radius-large: 16px;
+  --border-radius-full: 9999px;
+  
+  // 阴影
+  --shadow-light: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --shadow-heavy: 0 8px 32px rgba(0, 0, 0, 0.16);
+  
+  // 间距
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  
+  // 字体
+  --font-family-title: 'Bubblegum Sans', 'Comic Neue', cursive;
+  --font-family-body: 'Noto Sans SC', 'PingFang SC', sans-serif;
+  --font-family-code: 'Courier New', monospace;
+  
+  // 字体大小
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-xxl: 32px;
+  --font-size-xxxl: 48px;
+  
+  // 行高
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.8;
+  
+  // 边框
+  --border-width: 1px;
+  --border-style: solid;
+  --border-color: #EEEEEE;
+  
+  // 动画
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  --animation-speed: 0.3s; // 与theme store保持一致
+  
+  // 布局
+  --max-content-width: 1200px;
+  --max-width: 1200px; // 兼容MainLayout中的使用
+  --sidebar-width: 280px;
+}
+
+// 黑暗模式 - 使用dark类名而非dark-mode，与主题store保持一致
+.dark {
+  // 主色调保持不变
+  --color-primary: #FF9CBB;
+  --primary-color: #FF9CBB;
+  --primary-color-dark: #FF7CA5;
+  
+  --color-secondary1: #9CD4FF;
+  --color-secondary2: #B490FF;
+  --color-secondary3: #9CFFD4;
+  --secondary-color-1: #9CD4FF;
+  --secondary-color-2: #B490FF;
+  --secondary-color-3: #9CFFD4;
+  
+  // 中性色调整
+  --color-background: #121212;
+  --color-cardBackground: #1E1E1E;
+  --color-textPrimary: #FFFFFF;
+  --color-textSecondary: #CCCCCC;
+  --text-light: #999999;
+  
+  // 兼容旧代码和MainLayout
+  --background-color: #121212;
+  --card-background: #1E1E1E;
+  --text-primary: #FFFFFF;
+  --text-secondary: #CCCCCC;
+  --bg-primary: #121212;
+  
+  // 边框颜色
+  --border-color: #333333;
+  
+  // 阴影调整
+  --shadow-light: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-heavy: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+// 全局样式重置
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: var(--text-primary);
+  background-color: var(--background-color);
+  transition: background-color var(--transition-normal);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-title);
+  line-height: var(--line-height-tight);
+  margin-bottom: var(--spacing-md);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--secondary-color-2);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-medium);
+}
