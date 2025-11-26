@@ -115,6 +115,8 @@ const headerOpacity = ref(0);
 const isScrollingUp = ref(false);
 const lastScrollTop = ref(0);
 const heroBgRef = ref<HTMLElement>();
+// 导航栏位置控制
+const headerTranslateY = ref(-100); // 默认隐藏在视口上方
 
 // 计算是否显示侧边栏
 const showSidebar = computed(() => {
